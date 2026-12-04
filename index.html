@@ -2436,13 +2436,13 @@
             printOptions.printSummary && this.appendSummaryPage(printView, giftsSubset, partIndex);
 
             // 封底页
-            if (printOptions.printEndPage) {
+            /*if (printOptions.printEndPage) {
               const afterPage = document.createElement("div");
               afterPage.className = "print-page print-cover-page";
               // 封底暂未做自定义变量，保持原样
               afterPage.innerHTML = `<div class="w-full h-full" style="background: url('./static/cover2.jpg') center/cover no-repeat;"></div>`;
               printView.appendChild(afterPage);
-            }
+            }*/
 
             document.body.appendChild(printView);
             document.body.classList.add("printing");
@@ -3990,7 +3990,7 @@
           
           <div class="text-center mt-2 p-3 bg-yellow-50 rounded-lg text-xs text-yellow-700 border border-yellow-200">
             <i class="ri-information-line align-middle mr-1"></i>
-            本程序为开源免费程序，如果您觉得这个系统对您有帮助，欢迎联系作者提建议。
+            如果您觉得这个系统对您有帮助，欢迎联系作者提建议。
           </div>
         `;
           this.ui.showModal("联系开发者", html, [{ text: "关闭", class: "themed-button-secondary border px-6 py-2 rounded-lg" }]);
