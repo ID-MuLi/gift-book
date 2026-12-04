@@ -2,7 +2,7 @@
 
 一款**纯本地、零后端、完全本地运行的单页 Web 应用，** 旨在为各类红白喜事提供一个现代化、安全、高效的礼金（份子钱）管理解决方案。它彻底告别了传统的手写礼簿，通过数字化的方式解决了记录、统计、查询和存档的全部流程，以**简单易用**为最高设计原则。
 
-[在线演示](https://jingguanzhang.github.io/gift-book/)
+[在线演示](https://id-muli.github.io/gift-book/)
 
 ![unnamed](https://github.com/user-attachments/assets/1ebb4003-3dd5-442e-bc65-066ea17958eb)
 
@@ -13,7 +13,7 @@
 > **严禁任何形式的商业转售**（包括但不限于直接出售源码、打包倒卖、二次封装收费等）。
 
 
-> 如果需要二开倒卖请使用这个版本 https://github.com/jingguanzhang/gift-book-lite (含微信小程序)。
+> 如果需要二开倒卖请使用这个版本 https://github.com/id-muli/gift-book-lite (含微信小程序)。
 > 请尊重开源精神，违者必究。
 ---
 
@@ -63,7 +63,7 @@
 本系统由纯静态文件组成，**无需安装任何环境**。
 
 1. **下载**：从本项目Releases页面下载的windows预编译应用(exe)
-https://github.com/jingguanzhang/gift-book/releases/download/1.1/gift-book.exe
+https://github.com/id-muli/gift-book/releases/download/1.1/gift-book.exe
 
 2. **运行**：直接双击程序。
 3. **初始化**：
@@ -83,7 +83,7 @@ https://github.com/jingguanzhang/gift-book/releases/download/1.1/gift-book.exe
 
 ```
 # 克隆项目
-git clone https://github.com/jingguanzhang/gift-book.git
+git clone https://github.com/id-muli/gift-book.git
 
 # 进入目录
 cd gift-book
